@@ -1,4 +1,8 @@
 # Myanmar Web Development
 
-* [[Myanmar web fonts]]
+## Fonts
+
+* [[Web fonts]]
+* [[Font weights]]
+* [[Opentype and graphite features]]
 
