@@ -34,7 +34,7 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/font-language-override
 slanth = 1; watri = 1; lldot = 1;
 ```
 
-#### Khmati (kht) 
+#### Khamti Shan (kht) 
 
 ```
 khamti = 1; filled = 1;
