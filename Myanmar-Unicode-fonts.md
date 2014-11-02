@@ -1,5 +1,3 @@
-# Myanmar Unicode Fonts #
-                  
 ## Introduction ##
 
 The CSS3 font module specification is available at:
