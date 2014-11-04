@@ -56,8 +56,8 @@ Myanmar script Unicode fonts
 | Yoeyarzinyaw                            | 0.1                      | yes         | no  | ?     | OFL                                | mymr      |                     | clig, kern, liga                                                       | normal      | normal               | normal       | 0.55         | 1.29-1.27          |
 | [YunghkioSans](http://www.yunghkio.com/unicode/?p=1)    | 1.1                        | yes         | no  | yes   | OFL                                | mymr      | -                   | kern, liga                                                             | normal      | normal               | normal       | 0.55         | 1.27               |
 
-As can be seen from the table all Myanmar script Unicode fonts come in a single style and a single stretch. While four fonts are available in two or more weights.
+As can be seen from the table all Myanmar script Unicode fonts come in a single style and a single stretch. While eight fonts are available in two or more weights.
 
-**mym2** is defined in Creating and Supporting OpenType Fonts for Myanmar Script
+**mym2** is defined in [Creating and Supporting OpenType Fonts for Myanmar Script](http://www.microsoft.com/typography/OpenTypeDev/myanmar/intro.htm)
 
 **mymr** uses the default shaper in Uniscribe.
