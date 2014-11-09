@@ -69,4 +69,4 @@ As can be seen from the table all Myanmar script Unicode fonts come in a single 
 
 **mym2** is defined in [Creating and Supporting OpenType Fonts for Myanmar Script](http://www.microsoft.com/typography/OpenTypeDev/myanmar/intro.htm)
 
-**mymr** uses the default shaper in Uniscribe.0
+**mymr** uses the default shaper in Uniscribe.
