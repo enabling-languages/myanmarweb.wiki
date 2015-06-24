@@ -14,6 +14,12 @@ h2. Lists and counters
 * "CSS Counter Styles Level 3":http://dev.w3.org/csswg/css-counter-styles/
 * "Custom Counter Styles for International Content":http://w3c.github.io/predefined-counter-styles/
 
+h2. Default CSS styling and overrides
+
+* italics
+* "ol and ul":http://enabling-languages.github.io/myanmarweb/lists.html
+* 
+
 h2. Internationalised text layout
 
 * [[Requirements for Myanmar text layout]] - Underdevelopment 
