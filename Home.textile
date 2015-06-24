@@ -1,0 +1,27 @@
+h1. Myanmar Web Development
+
+h2. Fonts
+
+* [[Generic typeface families]]
+* [[Myanmar Unicode fonts]]
+* [[Web fonts]]
+* [[Font weights]]
+* [[Opentype and graphite features]]
+
+h2. Lists and counters
+
+* "CSS Lists and Counters Module Level 3":http://dev.w3.org/csswg/css-lists-3/
+* "CSS Counter Styles Level 3":http://dev.w3.org/csswg/css-counter-styles/
+* "Custom Counter Styles for International Content":http://w3c.github.io/predefined-counter-styles/
+
+h2. Internationalised text layout
+
+* [[Requirements for Myanmar text layout]] - Underdevelopment 
+
+Refer to:
+* "Improving text layout and typography on the Web and in eBooks":http://w3c.github.io/typography/
+* "Indic Layout Requirements":http://w3c.github.io/ilreq/
+* "Requirements for Chinese Text Layout":http://w3c.github.io/clreq/
+* "Requirements for Hangul Text Layout and Typography":http://w3c.github.io/klreq/
+* "Requirements for Japanese Text Layout":http://www.w3.org/TR/jlreq/
+* "Requirements for Latin Text Layout and Pagination":http://w3c.github.io/dpub-pagination/
