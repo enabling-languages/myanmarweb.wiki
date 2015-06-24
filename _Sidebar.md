@@ -1,4 +1,4 @@
 # Contents #
 
-* Home
+* [[Home]]
 * Text layout requirements
