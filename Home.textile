@@ -3,7 +3,7 @@ h1. Myanmar Web Development
 
 h2. Internationalised text layout
 
-* [[Prompts]]
+* [[Requirements for Myanmar text layout – Prompts]]
 * [[Requirements for Myanmar text layout]] - Draft
 
 Refer to:
