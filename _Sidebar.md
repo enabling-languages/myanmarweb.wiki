@@ -1,4 +1,4 @@
 # Contents #
 
 * [[Home]]
-* Text layout requirements
+* [[Requirements for Myanmar text layout]]
