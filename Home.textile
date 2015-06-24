@@ -22,7 +22,8 @@ h2. Default CSS styling and overrides
 
 h2. Internationalised text layout
 
-* [[Requirements for Myanmar text layout]] - Underdevelopment 
+* [[Prompts]]
+* [[Requirements for Myanmar text layout]] - Draft
 
 Refer to:
 * "Improving text layout and typography on the Web and in eBooks":http://w3c.github.io/typography/
